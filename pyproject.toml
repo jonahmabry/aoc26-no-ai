@@ -1,0 +1,30 @@
+
+[project]
+name = "aoc26"
+version = "12.1.26"
+description = "Advent of Code"
+readme = "README.md"
+authors = [{ name = "Alex Mabry" }]
+requires-python = ">=3.13,<4.0"
+dependencies = [
+    "jinja2>=3.1.6",
+    "advent-of-code-data>=2.1.0",
+    "browser-cookie3>=0.20.1",
+    "sortedcontainers>=2.4.0",
+]
+
+[project.scripts]
+generate = "bootstrap:generate"
+test = "aoc26.main:test"
+solve = "aoc26.main:solve"
+profile = "aoc26.profiler:main"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.8",
+]
+
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
